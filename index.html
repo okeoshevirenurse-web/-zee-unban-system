@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <title>ZEE UNBAN SYSTEM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">☠</span><span>ZEE<span class="gold"> SYSTEMS</span></span></a>
+    <span class="status"><i></i> SYSTEM INTERFACE</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">SECURE ACCOUNT MANAGEMENT PORTAL</div>
+      <h1>ZEE <span class="gold">UNBAN</span><br><span class="blue">SYSTEM</span></h1>
+      <p class="subtitle">Account review and recovery workspace</p>
+      <div class="hero-line"></div>
+    </section>
+
+    <nav class="zone-nav" aria-label="Main sections">
+      <button class="zone-tab active" data-panel="ban-panel">🚫 𝗕𝗔𝗡 𝗭𝗢𝗡𝗘</button>
+      <button class="zone-tab" data-panel="unban-panel">🔓 𝗨𝗡𝗕𝗔𝗡 𝗭𝗢𝗡𝗘</button>
+    </nav>
+
+    <section id="ban-panel" class="panel active">
+      <div class="section-heading">
+        <div><span class="kicker">01 / REPORT & CHECK</span><h2>BAN ZONE</h2></div>
+        <span class="pill gold-pill">GOLD ACCESS</span>
+      </div>
+      <div class="action-grid">
+        <article class="action-card">
+          <div class="card-icon gold-icon">⚑</div>
+          <h3>SUBMIT ACCOUNT REPORT</h3>
+          <p>Prepare a factual report for the platform to review. Reports are not sent automatically in this starter interface.</p>
+          <button class="primary-btn gold-btn" data-open="report-form">OPEN REPORT FORM <span>↗</span></button>
+        </article>
+        <article class="action-card">
+          <div class="card-icon blue-icon">⌕</div>
+          <h3>CHECK NUMBERS</h3>
+          <p>Check a number using your authorized status API. Results will show only after the API is connected.</p>
+          <button class="primary-btn blue-btn" data-open="check-form">CHECK STATUS <span>↗</span></button>
+        </article>
+      </div>
+
+      <div id="check-form" class="subpanel">
+        <div class="subpanel-head"><span class="blue-dot"></span><h3>NUMBER STATUS CHECKER</h3></div>
+        <label for="phone">PHONE NUMBER</label>
+        <input id="phone" type="tel" placeholder="Example: +2348012345678" autocomplete="tel">
+        <button id="check-button" class="primary-btn blue-btn full">CHECK NUMBER</button>
+        <p id="check-result" class="result" aria-live="polite">API NOT CONNECTED — add your API details to enable verified checks.</p>
+      </div>
+
+      <div id="report-form" class="subpanel">
+        <div class="subpanel-head"><span class="gold-dot"></span><h3>ACCOUNT REPORT FORM</h3></div>
+        <label for="report-account">ACCOUNT IDENTIFIER</label>
+        <input id="report-account" type="text" placeholder="Phone number or account ID">
+        <label for="report-reason">FACTUAL REASON FOR REVIEW</label>
+        <textarea id="report-reason" rows="3" placeholder="Describe the specific platform rule concern"></textarea>
+        <button id="prepare-report" class="primary-btn gold-btn full">PREPARE REPORT</button>
+        <p id="report-result" class="result" aria-live="polite">Reports should be accurate and submitted only through the platform's official process.</p>
+      </div>
+    </section>
+
+    <section id="unban-panel" class="panel">
+      <div class="section-heading">
+        <div><span class="kicker">02 / ACCOUNT RECOVERY</span><h2>UNBAN ZONE</h2></div>
+        <span class="pill blue-pill">RECOVERY</span>
+      </div>
+      <div class="subpanel">
+        <div class="subpanel-head"><span class="blue-dot"></span><h3>RECOVERY APPEAL</h3></div>
+        <label for="appeal-number">AFFECTED PHONE NUMBER</label>
+        <input id="appeal-number" type="tel" placeholder="Include country code">
+        <label for="appeal-email">CONTACT EMAIL</label>
+        <input id="appeal-email" type="email" placeholder="you@example.com">
+        <label for="appeal-details">APPEAL DETAILS</label>
+        <textarea id="appeal-details" rows="4" placeholder="Explain the account issue truthfully"></textarea>
+        <button id="prepare-appeal" class="primary-btn blue-btn full">PREPARE APPEAL</button>
+        <p id="appeal-result" class="result" aria-live="polite">Email sending will be enabled after secure email authentication is configured.</p>
+      </div>
+    </section>
+
+    <footer><span>☠ ZEE UNBAN SYSTEM</span><span>SECURE WORKSPACE · INITIAL BUILD</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
